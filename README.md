@@ -6,8 +6,8 @@ A short paper proposing the **Repository Context Layer**: a version-controlled, 
 
 > Git stores what changed; Repository Context stores what the project knows.
 
-- 📄 [context-md-manifesto.pdf](context-md-manifesto.pdf)
-- 🌐 [context-md-manifesto.html](context-md-manifesto.html)
+- 🎓 **[Research paper (preprint, PDF)](repository-context-layer-paper.pdf)** — pre-registered evaluation on SWE-bench Verified: +14.6 pp resolve on constraint-sharing tasks, −32% tokens per resolved task, and a capability-gradient result for context authorship. Replication package: [kerbelp/context-md](https://github.com/kerbelp/context-md/tree/main/experiment).
+- 📄 [Manifesto (PDF)](context-md-manifesto.pdf) · 🌐 [HTML](context-md-manifesto.html) — the original position paper
 
 The default implementation — a single `context.md` file with a minimal spec and example — lives at [kerbelp/context-md](https://github.com/kerbelp/context-md).
 
